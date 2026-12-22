@@ -84,11 +84,11 @@ TODO
     
 <!-- Definitions -->
 
-[cover-illustration]: <https://raw.githubusercontent.com/wiki/woctezuma/steam-lightweight-gan/img/generated_banners.jpg>
+[cover-illustration]: <img/generated_banners.jpg>
 
-[augmentation_illustration]: <https://raw.githubusercontent.com/wiki/woctezuma/steam-lightweight-gan/img/stylegan2-ada/augmentation_illustration.jpg>
-[augmentation_strength]: <https://raw.githubusercontent.com/wiki/woctezuma/steam-lightweight-gan/img/stylegan2-ada/augmentation_strength.jpg>
-[augmentation_types]: <https://raw.githubusercontent.com/wiki/woctezuma/steam-lightweight-gan/img/stylegan2-ada/augmentation_types.jpg>
+[augmentation_illustration]: <img/stylegan2-ada/augmentation_illustration.jpg>
+[augmentation_strength]: <img/stylegan2-ada/augmentation_strength.jpg>
+[augmentation_types]: <img/stylegan2-ada/augmentation_types.jpg>
 
 [steam-oneface-section]: <https://github.com/woctezuma/steam-filtered-image-data#steam-oneface-dataset>
 
