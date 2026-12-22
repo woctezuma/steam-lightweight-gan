@@ -57,7 +57,8 @@ During training, checkpoints of the model are saved every thousand epochs, and s
 
 ### Generated Steam banners
 
-TODO
+This section will be completed with a selection of generated banners.
+In the meantime, the cover illustration above shows examples of generated Steam banners, and model checkpoints are shared on [Google Drive][gdrive-lightweight-gan-checkpoints].
 
 ## References
 
